@@ -1,0 +1,1 @@
+VoiceGuard is an application that listens for a wake word ("Hey Akbank") and records the subsequent speech. The speech is then processed to verify if it belongs to a target speaker. If the verification is successful, the speech is converted to text and sent to ChatGPT for a response. The response from ChatGPT is displayed on the web interface.
